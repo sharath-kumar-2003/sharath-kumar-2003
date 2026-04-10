@@ -1,24 +1,88 @@
-# 💫 About Me:
-💻 MCA Student | Passionate about data analytics & Cybersecurity
-
-
-## 🌐 Socials:
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://linkedin.com/in/sharath-mamidi-536883395) [![Reddit](https://img.shields.io/badge/Reddit-%23FF4500.svg?logo=Reddit&logoColor=white)](https://reddit.com/user/winter-sky-2003) [![email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:sharathkumar2003.mca@gmail.com) 
-
-# 💻 Tech Stack:
-![Python](https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54) ![PowerShell](https://img.shields.io/badge/PowerShell-%235391FE.svg?style=for-the-badge&logo=powershell&logoColor=white) ![C](https://img.shields.io/badge/c-%2300599C.svg?style=for-the-badge&logo=c&logoColor=white) ![Bash Script](https://img.shields.io/badge/bash_script-%23121011.svg?style=for-the-badge&logo=gnu-bash&logoColor=white) ![Postgres](https://img.shields.io/badge/postgres-%23316192.svg?style=for-the-badge&logo=postgresql&logoColor=white) ![MySQL](https://img.shields.io/badge/mysql-4479A1.svg?style=for-the-badge&logo=mysql&logoColor=white)
-# 📊 GitHub Stats:
-![](https://github-readme-stats.vercel.app/api?username=sharath-kumar-2003&theme=nightowl&hide_border=false&include_all_commits=false&count_private=true)<br/>
-![](https://nirzak-streak-stats.vercel.app/?user=sharath-kumar-2003&theme=nightowl&hide_border=false)<br/>
-![](https://github-readme-stats.vercel.app/api/top-langs/?username=sharath-kumar-2003&theme=nightowl&hide_border=false&include_all_commits=false&count_private=true&layout=compact)
-
-## 🏆 GitHub Trophies
-![](https://github-profile-trophy.vercel.app/?username=sharath-kumar-2003&theme=radical&no-frame=false&no-bg=false&margin-w=4)
-
-### 🔝 Top Contributed Repo
-![](https://github-contributor-stats.vercel.app/api?username=sharath-kumar-2003&limit=5&theme=dark&combine_all_yearly_contributions=true)
+<h1 align="center">Hi 👋, I'm [Your Name]</h1>
+<h3 align="center">Aspiring Data Engineer | AI/ML Enthusiast</h3>
 
 ---
-[![](https://visitcount.itsvg.in/api?id=sharath-kumar-2003&icon=1&color=0)](https://visitcount.itsvg.in)
 
-<!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->
+<p align="center">
+  <img src="https://readme-typing-svg.herokuapp.com?lines=Data+Engineering+Learner;AI+%26+ML+Explorer;Building+Real+World+Projects;Always+Learning+🚀&center=true&width=500&height=50">
+</p>
+
+---
+
+## 🧠 About Me
+
+- 🎓 I am a **[Your Degree / Student / Self-taught learner]**
+- 💻 Focused on **Data Engineering & AI/ML**
+- 🔧 Currently learning: `Apache Spark`, `Kafka`, `Cloud (AWS/GCP)`
+- 🚀 Goal: To work at top companies like **Mastercard**
+- 📊 Love working with **data pipelines & real-world datasets**
+
+---
+
+## 🛠️ Tech Stack
+
+### 💻 Languages
+![Python](https://img.shields.io/badge/Python-blue?style=for-the-badge&logo=python)
+![SQL](https://img.shields.io/badge/SQL-orange?style=for-the-badge&logo=mysql)
+
+### ⚙️ Data Engineering
+![Apache Spark](https://img.shields.io/badge/Spark-red?style=for-the-badge&logo=apachespark)
+![Kafka](https://img.shields.io/badge/Kafka-black?style=for-the-badge&logo=apachekafka)
+![Airflow](https://img.shields.io/badge/Airflow-darkred?style=for-the-badge&logo=apacheairflow)
+
+### ☁️ Cloud
+![AWS](https://img.shields.io/badge/AWS-yellow?style=for-the-badge&logo=amazonaws)
+
+### 🤖 ML Tools
+![Pandas](https://img.shields.io/badge/Pandas-lightblue?style=for-the-badge&logo=pandas)
+![Scikit-Learn](https://img.shields.io/badge/ScikitLearn-orange?style=for-the-badge&logo=scikitlearn)
+
+---
+
+## 📂 Projects
+
+### 🔹 Data Pipeline Project
+- Built an ETL pipeline using Python + SQL
+- Processed and stored large datasets
+
+### 🔹 Machine Learning Project
+- Created a model for [your use case]
+- Used Pandas + Scikit-learn
+
+👉 *(Add your GitHub project links here)*
+
+---
+
+## 📊 GitHub Stats
+
+<p align="center">
+  <img src="https://github-readme-stats.vercel.app/api?username=YOUR_USERNAME&show_icons=true&theme=tokyonight" />
+  <img src="https://github-readme-streak-stats.herokuapp.com/?user=YOUR_USERNAME&theme=tokyonight" />
+</p>
+
+---
+
+## 🔥 Contribution Graph
+
+<p align="center">
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=YOUR_USERNAME&theme=tokyo-night"/>
+</p>
+
+---
+
+## 😺 Just Me Coding...
+
+<p align="center">
+  <img src="./cat.gif" width="300"/>
+</p>
+
+---
+
+## 📫 Connect With Me
+
+- 💼 LinkedIn: [Your LinkedIn]
+- 📧 Email: [Your Email]
+
+---
+
+<h3 align="center">✨ "Turning Data into Insights & Systems" ✨</h3>
