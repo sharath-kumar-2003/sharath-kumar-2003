@@ -1,110 +1,105 @@
 <div align="center">
 
-<!-- Typing header — no broken image services, pure SVG API -->
-[![Typing SVG](https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=36&duration=3000&pause=1000&color=F0F6FC&center=true&vCenter=true&width=700&height=80&lines=Hi%2C+I'm+Sharath+Kumar+%F0%9F%91%8B;Data+Engineer+in+the+Making;AI+%26+ML+Enthusiast;Building+pipelines%2C+one+query+at+a+time)](https://git.io/typing-svg)
+<!-- TYPING HEADER — short lines so they never get cut off on GitHub -->
+[![Typing SVG](https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=28&pause=1000&color=58A6FF&center=true&vCenter=true&width=600&height=70&lines=Hey+there%2C+I'm+Sharath+Kumar!;Aspiring+Data+Engineer+%F0%9F%9A%80;AI+%26+ML+Enthusiast+%F0%9F%A4%96;Building+pipelines+%26+models+%F0%9F%94%A5)](https://git.io/typing-svg)
 
 <br/>
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-161b22?style=for-the-badge&logo=linkedin&logoColor=0A66C2&labelColor=21262d)](https://www.linkedin.com/in/sharath-mamidi-536883395/)&nbsp;
-[![Gmail](https://img.shields.io/badge/Gmail-161b22?style=for-the-badge&logo=gmail&logoColor=EA4335&labelColor=21262d)](mailto:sharathkumar2003.mca@gmail.com)&nbsp;
-[![GitHub](https://img.shields.io/badge/GitHub-161b22?style=for-the-badge&logo=github&logoColor=f0f6fc&labelColor=21262d)](https://github.com/sharath-kumar-2003)
+<!-- SOCIAL BADGES -->
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/sharath-mamidi-536883395/)
+[![Gmail](https://img.shields.io/badge/Gmail-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:sharathkumar2003.mca@gmail.com)
+[![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/sharath-kumar-2003)
 
-[![Profile Views](https://komarev.com/ghpvc/?username=sharath-kumar-2003&style=flat-square&color=58a6ff&label=profile+views)](https://github.com/sharath-kumar-2003)&nbsp;&nbsp;
-[![Status](https://img.shields.io/badge/%E2%9C%A6%20open%20to%20opportunities-3fb950?style=flat-square)](https://www.linkedin.com/in/sharath-mamidi-536883395/)
+<br/>
+
+[![Profile Views](https://komarev.com/ghpvc/?username=sharath-kumar-2003&style=flat-square&color=58a6ff&label=Profile+Views)](https://github.com/sharath-kumar-2003)
+&nbsp;
+![Status](https://img.shields.io/badge/%F0%9F%9F%A2%20Open%20to%20Opportunities-2ea043?style=flat-square)
 
 </div>
 
-<br/>
-
 ---
 
-<!-- About + cat GIF — clean 2-col table -->
+<!-- ABOUT + CAT GIF — mobile-friendly single column fallback via HTML table -->
 <table>
 <tr>
-<td width="55%" valign="middle">
+<td valign="middle" width="60%">
+
+### 👾 `whoami`
 
 ```yaml
-# ── whoami ──────────────────────────────
 name      : "Sharath Kumar"
-
 education :
-  current : MCA        # pursuing
-  prev    : BCA        # graduated
+  pursuing: MCA
+  completed: BCA
 
 goal      : "Data Engineer"
-passion   : ["AI", "ML", "Big Data", "Pipelines"]
+interests : ["AI", "ML", "Big Data"]
 location  : "India 🇮🇳"
-
-status    : "building · learning · shipping 🚀"
-email     : "sharathkumar2003.mca@gmail.com"
-# ────────────────────────────────────────
+status    : "building · learning · shipping"
+contact   : "sharathkumar2003.mca@gmail.com"
 ```
 
 </td>
-<td width="45%" align="center" valign="middle">
+<td valign="middle" align="center" width="40%">
 
-<img src="cat.gif" width="210" alt="coding cat" />
-
+<img src="cat.gif" width="200" alt="cute coding cat gif" />
 <br/>
-
-`// currently_coding.exe`
+<sub><code>currently_coding.exe</code></sub>
 
 </td>
 </tr>
 </table>
 
+---
+
+## ⚔️ Warrior's Arsenal
+
 <br/>
+
+<!-- FIERY CUTE GIFs — one row for warrior vibe -->
+<div align="center">
+<img src="sword.gif" height="80" alt="sword warrior" />&nbsp;&nbsp;&nbsp;&nbsp;
+<img src="https://media.giphy.com/media/v1.Y2lkPTc5MGI3NjExanVuenVvenp1bHcwanVhZm5yajhyNnN4aGVzNHJtbnJ3MHV2bmVreSZlcD12MV9pbnRlcm5hbF9naWZfYnlfaWQmY3Q9Zw/ZVik7pIojeRR5x3Jil/giphy.gif" height="80" alt="fire energy gif" />&nbsp;&nbsp;&nbsp;&nbsp;
+<img src="https://media.giphy.com/media/v1.Y2lkPTc5MGI3NjExZzlkbGUxMGQzN2NzeGN1N2tycmV1aHRhZm8wbzdncGZjcTBybHhnbyZlcD12MV9pbnRlcm5hbF9naWZfYnlfaWQmY3Q9Zw/du3J3cXyzhj75IOgvA/giphy.gif" height="80" alt="cute warrior chibi gif" />
+</div>
+
+<br/>
+
+### 🗄️ Data Engineering
+
+![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=FFD43B)
+![SQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white)
+![Apache Spark](https://img.shields.io/badge/Apache_Spark-E25A1C?style=for-the-badge&logo=apachespark&logoColor=white)
+![Apache Kafka](https://img.shields.io/badge/Apache_Kafka-231F20?style=for-the-badge&logo=apachekafka&logoColor=white)
+
+### 🤖 AI & Machine Learning
+
+![TensorFlow](https://img.shields.io/badge/TensorFlow-FF6F00?style=for-the-badge&logo=tensorflow&logoColor=white)
+![PyTorch](https://img.shields.io/badge/PyTorch-EE4C2C?style=for-the-badge&logo=pytorch&logoColor=white)
+
+### ☁️ Cloud & DevOps
+
+![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
+![Kubernetes](https://img.shields.io/badge/Kubernetes-326CE5?style=for-the-badge&logo=kubernetes&logoColor=white)
+![AWS](https://img.shields.io/badge/Amazon_AWS-FF9900?style=for-the-badge&logo=amazonaws&logoColor=white)
+![GCP](https://img.shields.io/badge/Google_Cloud-4285F4?style=for-the-badge&logo=googlecloud&logoColor=white)
+
+### 📊 Visualization
+
+![Power BI](https://img.shields.io/badge/Power_BI-F2C811?style=for-the-badge&logo=powerbi&logoColor=black)
+![Tableau](https://img.shields.io/badge/Tableau-E97627?style=for-the-badge&logo=tableau&logoColor=white)
 
 ---
 
-## ⚡ Tech Stack
-
-<br/>
-
-**`// Data Engineering`**
-
-![Python](https://img.shields.io/badge/Python-21262d?style=for-the-badge&logo=python&logoColor=FFD43B)&nbsp;
-![SQL](https://img.shields.io/badge/SQL-21262d?style=for-the-badge&logo=postgresql&logoColor=4169E1)&nbsp;
-![Apache Spark](https://img.shields.io/badge/PySpark-21262d?style=for-the-badge&logo=apachespark&logoColor=E25A1C)&nbsp;
-![Apache Kafka](https://img.shields.io/badge/Kafka-21262d?style=for-the-badge&logo=apachekafka&logoColor=ffffff)
-
-<br/>
-
-**`// AI & Machine Learning`**
-
-![TensorFlow](https://img.shields.io/badge/TensorFlow-21262d?style=for-the-badge&logo=tensorflow&logoColor=FF6F00)&nbsp;
-![PyTorch](https://img.shields.io/badge/PyTorch-21262d?style=for-the-badge&logo=pytorch&logoColor=EE4C2C)
-
-<br/>
-
-**`// Cloud & DevOps`**
-
-![Docker](https://img.shields.io/badge/Docker-21262d?style=for-the-badge&logo=docker&logoColor=2496ED)&nbsp;
-![Kubernetes](https://img.shields.io/badge/Kubernetes-21262d?style=for-the-badge&logo=kubernetes&logoColor=326CE5)&nbsp;
-![AWS](https://img.shields.io/badge/AWS-21262d?style=for-the-badge&logo=amazonaws&logoColor=FF9900)&nbsp;
-![GCP](https://img.shields.io/badge/GCP-21262d?style=for-the-badge&logo=googlecloud&logoColor=4285F4)
-
-<br/>
-
-**`// Visualization`**
-
-![Power BI](https://img.shields.io/badge/Power_BI-21262d?style=for-the-badge&logo=powerbi&logoColor=F2C811)&nbsp;
-![Tableau](https://img.shields.io/badge/Tableau-21262d?style=for-the-badge&logo=tableau&logoColor=E97627)
-
-<br/>
-
----
-
-## 📊 GitHub Stats
+## 📈 GitHub Stats
 
 <br/>
 
 <div align="center">
 
-<!-- Stats card — theme=dark works reliably -->
-<img height="180" src="https://github-readme-stats.vercel.app/api?username=sharath-kumar-2003&show_icons=true&count_private=true&hide_border=true&theme=dark&bg_color=0d1117&title_color=f0f6fc&icon_color=58a6ff&text_color=8b949e" />
-&nbsp;&nbsp;
-<img height="180" src="https://github-readme-stats.vercel.app/api/top-langs/?username=sharath-kumar-2003&layout=compact&hide_border=true&theme=dark&bg_color=0d1117&title_color=f0f6fc&text_color=8b949e&langs_count=6" />
+<!-- Using streak-stats which is very reliable -->
+[![GitHub Streak](https://streak-stats.demolab.com?user=sharath-kumar-2003&theme=github-dark-blue&hide_border=true&background=0d1117&stroke=30363d&ring=58a6ff&fire=ff7b72&currStreakNum=f0f6fc&sideNums=f0f6fc&currStreakLabel=58a6ff&sideLabels=8b949e&dates=484f58&border_radius=10)](https://streak-stats.demolab.com)
 
 </div>
 
@@ -112,8 +107,8 @@ email     : "sharathkumar2003.mca@gmail.com"
 
 <div align="center">
 
-<!-- Streak — working URL with clean dark palette -->
-[![GitHub Streak](https://streak-stats.demolab.com?user=sharath-kumar-2003&hide_border=true&background=0d1117&stroke=21262d&ring=58a6ff&fire=ff7b72&currStreakNum=f0f6fc&sideNums=f0f6fc&currStreakLabel=58a6ff&sideLabels=8b949e&dates=484f58)](https://streak-stats.demolab.com)
+<!-- Activity graph — reliable endpoint -->
+[![Contribution Graph](https://github-readme-activity-graph.vercel.app/graph?username=sharath-kumar-2003&bg_color=0d1117&color=58a6ff&line=58a6ff&point=ffffff&area=true&area_color=0d2a50&hide_border=true&radius=6)](https://github.com/ashutosh00710/github-readme-activity-graph)
 
 </div>
 
@@ -121,42 +116,32 @@ email     : "sharathkumar2003.mca@gmail.com"
 
 <div align="center">
 
-<!-- Activity graph — correct working URL -->
-[![Ashutosh's github activity graph](https://github-readme-activity-graph.vercel.app/graph?username=sharath-kumar-2003&bg_color=0d1117&color=58a6ff&line=58a6ff&point=f0f6fc&area_color=0d2f5e&area=true&hide_border=true&custom_title=Contribution+Activity)](https://github.com/ashutosh00710/github-readme-activity-graph)
+<!-- WakaTime / GitHub trophies — reliable -->
+[![Trophies](https://github-profile-trophy.vercel.app/?username=sharath-kumar-2003&theme=darkhub&no-frame=true&no-bg=true&margin-w=8&column=4)](https://github.com/ryo-ma/github-profile-trophy)
 
 </div>
-
-<br/>
 
 ---
 
-<!-- Footer — sword + new fire warrior GIF -->
+## 🔥 Currently Into
+
+```python
+current_focus = {
+    "📚 studying"  : "MCA — Big Data & AI modules",
+    "🔧 building"  : "data pipelines & ML models",
+    "☁️ exploring" : "cloud-native data engineering",
+    "🎯 goal"      : "Land a Data Engineer role",
+}
+```
+
+---
+
 <div align="center">
 
-<table>
-<tr>
-<td align="center" width="33%">
-<img src="sword.gif" width="90" alt="warrior sword" />
-<br/><sub><code>// warrior.mode = ON</code></sub>
-</td>
-<td align="center" width="33%">
+<img src="https://media.giphy.com/media/v1.Y2lkPTc5MGI3NjExanVuenVvenp1bHcwanVhZm5yajhyNnN4aGVzNHJtbnJ3MHV2bmVreSZlcD12MV9pbnRlcm5hbF9naWZfYnlfaWQmY3Q9Zw/ZVik7pIojeRR5x3Jil/giphy.gif" height="60" alt="fire" />
 
-*`"Data is the new oil.`*
-<br/>
-*`I'm here to refine it —`*
-<br/>
-*`pipeline by pipeline."`*
+### *"Data is the new oil — I'm here to refine it, pipeline by pipeline."*
 
-</td>
-<td align="center" width="33%">
-<img src="https://media.giphy.com/media/3oriO6S8QjzXuSBB7W/giphy.gif" width="90" alt="fire" />
-<br/><sub><code>// hustle.exe running</code></sub>
-</td>
-</tr>
-</table>
-
-<br/>
-
-![wave](https://raw.githubusercontent.com/sharath-kumar-2003/sharath-kumar-2003/main/wave.svg)
+<sub>⭐ If you find my work helpful, consider starring my repositories!</sub>
 
 </div>
