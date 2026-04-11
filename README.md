@@ -1,72 +1,88 @@
 <div align="center">
 
-<img src="cat.gif" width="110" alt="coding cat" />
+<img src="cat.gif" width="100" alt="coding" />
 
-<h1>Hi, I'm Sharath Kumar 👋</h1>
+<br/>
 
-<p><em>Aspiring Data Engineer &nbsp;·&nbsp; AI/ML Enthusiast &nbsp;·&nbsp; MCA Candidate</em></p>
+![Typing SVG](https://readme-typing-svg.demolab.com?font=Cinzel&size=32&duration=3000&pause=1000&color=C9A84C&center=true&vCenter=true&width=600&lines=Sharath+Kumar;Data+Engineer+in+the+Making;AI+%26+ML+Enthusiast)
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/sharath-mamidi-536883395/)
-[![Gmail](https://img.shields.io/badge/Gmail-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:sharathkumar2003.mca@gmail.com)
-[![GitHub](https://img.shields.io/badge/GitHub-24292F?style=for-the-badge&logo=github&logoColor=white)](https://github.com/sharath-kumar-2003)
+<br/>
+
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-1B2A4A?style=for-the-badge&logo=linkedin&logoColor=C9A84C)](https://www.linkedin.com/in/sharath-mamidi-536883395/)
+[![Gmail](https://img.shields.io/badge/Gmail-1B2A4A?style=for-the-badge&logo=gmail&logoColor=C9A84C)](mailto:sharathkumar2003.mca@gmail.com)
+[![GitHub](https://img.shields.io/badge/GitHub-1B2A4A?style=for-the-badge&logo=github&logoColor=C9A84C)](https://github.com/sharath-kumar-2003)
+
+<br/>
+
+![divider](https://raw.githubusercontent.com/andreasbm/readme/master/assets/lines/rainbow.png)
+
+</div>
+
+<img align="right" src="sword.gif" width="130" alt="warrior" />
+
+## ✦ About Me
+
+> *"Turning raw data into actionable intelligence — one pipeline at a time."*
+
+- 🎓 **MCA** (pursuing) &nbsp;|&nbsp; **BCA** (graduated)
+- ⚙️ Aspiring **Data Engineer** — pipelines, architecture & scale
+- 🧠 Deep interest in **Artificial Intelligence & Machine Learning**
+- ☁️ Exploring **cloud-native data infrastructure**
+- 📬 **sharathkumar2003.mca@gmail.com**
+
+<br clear="right"/>
+
+---
+
+## ✦ Technology Arsenal
+
+<div align="center">
+
+### ◈ Data Engineering
+
+![Python](https://img.shields.io/badge/Python-1B2A4A?style=for-the-badge&logo=python&logoColor=C9A84C)
+![SQL](https://img.shields.io/badge/SQL-1B2A4A?style=for-the-badge&logo=postgresql&logoColor=C9A84C)
+![PySpark](https://img.shields.io/badge/PySpark-1B2A4A?style=for-the-badge&logo=apachespark&logoColor=C9A84C)
+![Kafka](https://img.shields.io/badge/Kafka-1B2A4A?style=for-the-badge&logo=apachekafka&logoColor=C9A84C)
+
+### ◈ Artificial Intelligence & ML
+
+![TensorFlow](https://img.shields.io/badge/TensorFlow-1B2A4A?style=for-the-badge&logo=tensorflow&logoColor=C9A84C)
+![PyTorch](https://img.shields.io/badge/PyTorch-1B2A4A?style=for-the-badge&logo=pytorch&logoColor=C9A84C)
+
+### ◈ Cloud & DevOps
+
+![Docker](https://img.shields.io/badge/Docker-1B2A4A?style=for-the-badge&logo=docker&logoColor=C9A84C)
+![Kubernetes](https://img.shields.io/badge/Kubernetes-1B2A4A?style=for-the-badge&logo=kubernetes&logoColor=C9A84C)
+![AWS](https://img.shields.io/badge/AWS-1B2A4A?style=for-the-badge&logo=amazonaws&logoColor=C9A84C)
+![GCP](https://img.shields.io/badge/GCP-1B2A4A?style=for-the-badge&logo=googlecloud&logoColor=C9A84C)
+
+### ◈ Visualization
+
+![Power BI](https://img.shields.io/badge/Power_BI-1B2A4A?style=for-the-badge&logo=powerbi&logoColor=C9A84C)
+![Tableau](https://img.shields.io/badge/Tableau-1B2A4A?style=for-the-badge&logo=tableau&logoColor=C9A84C)
 
 </div>
 
 ---
 
-## About Me
-
-<img align="right" src="sword.gif" width="120" alt="warrior gif" />
-
-- 🎓 Currently pursuing **MCA** | Graduated with **BCA**
-- 🚀 On a mission to become a **Data Engineer**
-- 🤖 Passionate about **AI & Machine Learning**
-- 🔧 Building skills in big data, pipelines & cloud infrastructure
-- 📬 Reach me at **sharathkumar2003.mca@gmail.com**
-
----
-
-## 🛠 Tech Stack
-
-### Data Engineering
-![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
-![SQL](https://img.shields.io/badge/SQL-4479A1?style=flat-square&logo=postgresql&logoColor=white)
-![PySpark](https://img.shields.io/badge/PySpark-E25A1C?style=flat-square&logo=apachespark&logoColor=white)
-![Apache Kafka](https://img.shields.io/badge/Kafka-231F20?style=flat-square&logo=apachekafka&logoColor=white)
-
-### AI & Machine Learning
-![TensorFlow](https://img.shields.io/badge/TensorFlow-FF6F00?style=flat-square&logo=tensorflow&logoColor=white)
-![PyTorch](https://img.shields.io/badge/PyTorch-EE4C2C?style=flat-square&logo=pytorch&logoColor=white)
-
-### Infrastructure & Cloud
-![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
-![Kubernetes](https://img.shields.io/badge/Kubernetes-326CE5?style=flat-square&logo=kubernetes&logoColor=white)
-![AWS](https://img.shields.io/badge/AWS-FF9900?style=flat-square&logo=amazonaws&logoColor=white)
-![GCP](https://img.shields.io/badge/GCP-4285F4?style=flat-square&logo=googlecloud&logoColor=white)
-
-### Visualization
-![Power BI](https://img.shields.io/badge/Power_BI-F2C811?style=flat-square&logo=powerbi&logoColor=black)
-![Tableau](https://img.shields.io/badge/Tableau-E97627?style=flat-square&logo=tableau&logoColor=white)
-
----
-
-## 📊 GitHub Statistics
+## ✦ GitHub Analytics
 
 <div align="center">
 
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=sharath-kumar-2003&show_icons=true&theme=default&hide_border=true&title_color=333333&icon_color=4479A1&text_color=555555)
+![GitHub Stats](https://github-readme-stats.vercel.app/api?username=sharath-kumar-2003&show_icons=true&theme=github_dark&hide_border=true&bg_color=0d1627&title_color=C9A84C&icon_color=C9A84C&text_color=8899aa&ring_color=C9A84C)
 
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=sharath-kumar-2003&layout=compact&theme=default&hide_border=true&title_color=333333&text_color=555555)
+![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=sharath-kumar-2003&layout=compact&theme=github_dark&hide_border=true&bg_color=0d1627&title_color=C9A84C&text_color=8899aa)
 
 </div>
 
 ---
 
-## 🔥 Streak
+## ✦ Contribution Streak
 
 <div align="center">
 
-[![GitHub Streak](https://streak-stats.demolab.com?user=sharath-kumar-2003&theme=default&hide_border=true&stroke=dddddd&ring=4479A1&fire=E25A1C&currStreakLabel=333333)](https://git.io/streak-stats)
+[![GitHub Streak](https://streak-stats.demolab.com?user=sharath-kumar-2003&theme=github-dark-blue&hide_border=true&background=0d1627&stroke=C9A84C&ring=C9A84C&fire=C9A84C&currStreakLabel=C9A84C&sideLabels=8899aa&dates=8899aa)](https://git.io/streak-stats)
 
 </div>
 
@@ -74,8 +90,10 @@
 
 <div align="center">
 
-*"Every great data engineer started with a single query."*
+![divider](https://raw.githubusercontent.com/andreasbm/readme/master/assets/lines/rainbow.png)
 
-⭐ **Star repositories you find useful — it means a lot!** ⭐
+*Crafted with precision · Driven by data · Powered by curiosity*
+
+**© Sharath Kumar · sharath-kumar-2003**
 
 </div>
