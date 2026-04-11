@@ -2,55 +2,39 @@
 
 <!-- ═══════════════════ HERO ═══════════════════ -->
 
-<img src="https://user-images.githubusercontent.com/74038190/213910845-af37a709-8995-40d6-be59-724571e17571.gif" width="600">
+<img src="https://user-images.githubusercontent.com/74038190/213910845-af37a709-8995-40d6-be59-724571e17571.gif" width="700">
 
 <br><br>
 
 ## Hi, I'm Sharath 👋
 
-<img src="https://readme-typing-svg.demolab.com?font=Inter&weight=500&size=20&duration=3000&pause=1000&color=C9D1D9&center=true&vCenter=true&repeat=true&width=450&height=45&lines=Data+Engineer;Machine+Learning+Enthusiast;Building+Pipelines+%26+Models" alt="Typing SVG" />
+<img src="https://readme-typing-svg.demolab.com?font=Inter&weight=500&size=20&duration=3000&pause=1000&color=C9D1D9&center=true&vCenter=true&repeat=true&width=500&height=45&lines=Data+Engineer;Machine+Learning+Enthusiast;Building+Pipelines+%26+Models" alt="Typing SVG" />
 
 <br>
 
 <a href="https://www.linkedin.com/in/sharath-mamidi-536883395/"><img src="https://img.shields.io/badge/LinkedIn-0d1117?style=flat-square&logo=linkedin&logoColor=0A66C2" alt="LinkedIn"/></a>
-&nbsp;
+&nbsp;&nbsp;
 <a href="mailto:sharathkumar2003.mca@gmail.com"><img src="https://img.shields.io/badge/Gmail-0d1117?style=flat-square&logo=gmail&logoColor=EA4335" alt="Gmail"/></a>
-&nbsp;
+&nbsp;&nbsp;
 <a href="https://github.com/sharath-kumar-2003"><img src="https://img.shields.io/badge/GitHub-0d1117?style=flat-square&logo=github&logoColor=c9d1d9" alt="GitHub"/></a>
-&nbsp;
+&nbsp;&nbsp;
 <a href="#"><img src="https://img.shields.io/badge/Portfolio-0d1117?style=flat-square&logo=safari&logoColor=c9d1d9" alt="Portfolio"/></a>
 
 <br>
 
 </div>
 
-<!-- ═══════════════════ DIVIDER ═══════════════════ -->
+<!-- ═══════════════════ ABOUT ═══════════════════ -->
 
 <img src="https://user-images.githubusercontent.com/74038190/212284100-561aa473-3905-4a80-b561-0d28506553ee.gif" width="100%">
 
-<!-- ═══════════════════ ABOUT ═══════════════════ -->
-
-<div align="center">
+<table>
+<tr>
+<td valign="top" width="55%">
 
 ### &nbsp;About Me
 
-</div>
-
-<br>
-
-<div align="center">
-
-<img src="cat.gif" width="200" alt="cute cat coding">
-
-<br>
-
-<sub><code>me_debugging_at_3am.exe</code></sub>
-
-</div>
-
-<br>
-
-I'm an aspiring **Data Engineer** focused on building clean, scalable data systems.  
+I'm an aspiring **Data Engineer** with a focus on building clean, scalable data systems.  
 Currently pursuing my **MCA**, specialising in data engineering and applied AI.
 
 I care about well-structured pipelines, reproducible ML workflows,  
@@ -64,11 +48,24 @@ learning   : Deep Learning  ·  MLOps  ·  Cloud
 location   : India
 ```
 
-<!-- ═══════════════════ DIVIDER ═══════════════════ -->
+</td>
+<td valign="middle" align="center" width="45%">
+
+<img src="cat.gif" width="280" alt="cute cat coding">
+
+<br>
+
+<sub><code>me_debugging_at_3am.exe</code></sub>
+
+</td>
+</tr>
+</table>
+
+<!-- ═══════════════════ TECH STACK ═══════════════════ -->
 
 <img src="https://user-images.githubusercontent.com/74038190/212284100-561aa473-3905-4a80-b561-0d28506553ee.gif" width="100%">
 
-<!-- ═══════════════════ TECH STACK ═══════════════════ -->
+<br>
 
 <div align="center">
 
@@ -76,22 +73,43 @@ location   : India
 
 <br>
 
-<!-- Animated tech icons — clean grid -->
-<img src="https://techstack-generator.vercel.app/python-icon.svg" alt="Python" width="50" height="50" />
-&nbsp;&nbsp;
-<img src="https://techstack-generator.vercel.app/js-icon.svg" alt="JavaScript" width="50" height="50" />
-&nbsp;&nbsp;
-<img src="https://techstack-generator.vercel.app/java-icon.svg" alt="Java" width="50" height="50" />
-&nbsp;&nbsp;
-<img src="https://techstack-generator.vercel.app/mysql-icon.svg" alt="SQL" width="50" height="50" />
-&nbsp;&nbsp;
-<img src="https://techstack-generator.vercel.app/docker-icon.svg" alt="Docker" width="50" height="50" />
-&nbsp;&nbsp;
-<img src="https://techstack-generator.vercel.app/aws-icon.svg" alt="AWS" width="50" height="50" />
-&nbsp;&nbsp;
-<img src="https://techstack-generator.vercel.app/github-icon.svg" alt="GitHub" width="50" height="50" />
+<!-- Animated tech icons — clean grid, dark theme -->
+<table>
+<tr>
+<td align="center" width="96">
+<img src="https://techstack-generator.vercel.app/python-icon.svg" alt="Python" width="48" height="48" />
+<br><sub><b>Python</b></sub>
+</td>
+<td align="center" width="96">
+<img src="https://techstack-generator.vercel.app/js-icon.svg" alt="JavaScript" width="48" height="48" />
+<br><sub><b>JavaScript</b></sub>
+</td>
+<td align="center" width="96">
+<img src="https://techstack-generator.vercel.app/java-icon.svg" alt="Java" width="48" height="48" />
+<br><sub><b>Java</b></sub>
+</td>
+<td align="center" width="96">
+<img src="https://techstack-generator.vercel.app/mysql-icon.svg" alt="SQL" width="48" height="48" />
+<br><sub><b>SQL</b></sub>
+</td>
+<td align="center" width="96">
+<img src="https://techstack-generator.vercel.app/docker-icon.svg" alt="Docker" width="48" height="48" />
+<br><sub><b>Docker</b></sub>
+</td>
+<td align="center" width="96">
+<img src="https://techstack-generator.vercel.app/aws-icon.svg" alt="AWS" width="48" height="48" />
+<br><sub><b>AWS</b></sub>
+</td>
+<td align="center" width="96">
+<img src="https://techstack-generator.vercel.app/github-icon.svg" alt="GitHub" width="48" height="48" />
+<br><sub><b>GitHub</b></sub>
+</td>
+</tr>
+</table>
 
-<br><br>
+<br>
+
+<!-- Monochrome badges — grouped by domain -->
 
 `Data & ML`
 
@@ -121,11 +139,11 @@ location   : India
 
 </div>
 
-<!-- ═══════════════════ DIVIDER ═══════════════════ -->
+<!-- ═══════════════════ GITHUB STATS ═══════════════════ -->
 
 <img src="https://user-images.githubusercontent.com/74038190/212284100-561aa473-3905-4a80-b561-0d28506553ee.gif" width="100%">
 
-<!-- ═══════════════════ GITHUB STATS ═══════════════════ -->
+<br>
 
 <div align="center">
 
@@ -143,44 +161,49 @@ location   : India
 
 </div>
 
-<!-- ═══════════════════ DIVIDER ═══════════════════ -->
+<!-- ═══════════════════ SWORD + CURRENTLY ═══════════════════ -->
 
 <img src="https://user-images.githubusercontent.com/74038190/212284100-561aa473-3905-4a80-b561-0d28506553ee.gif" width="100%">
 
-<!-- ═══════════════════ WHAT I'M WORKING ON ═══════════════════ -->
-
-<div align="center">
-
-### &nbsp;What I'm Working On
-
 <br>
 
-<img src="sword.gif" width="250" alt="swordsman aesthetic">
+<table>
+<tr>
+<td align="center" valign="middle" width="45%">
+<img src="sword.gif" width="280" alt="swordsman aesthetic">
+</td>
+<td valign="middle" width="55%">
 
-<br><br>
-
-</div>
+### &nbsp;What I'm Working On
 
 - 🔭 &nbsp;Building **data pipelines** & training **ML models**
 - 🌱 &nbsp;Learning **deep learning** & **cloud-native** architecture
 - 🎯 &nbsp;Goal — become a **Data Engineer**
 - 📫 &nbsp;Reach me at **sharathkumar2003.mca@gmail.com**
 
+</td>
+</tr>
+</table>
+
 <br>
 
-<!-- ═══════════════════ DIVIDER ═══════════════════ -->
+<!-- ═══════════════════ CUTE GIF ═══════════════════ -->
 
-<img src="https://user-images.githubusercontent.com/74038190/212284100-561aa473-3905-4a80-b561-0d28506553ee.gif" width="100%">
+<div align="center">
+
+<img src="https://user-images.githubusercontent.com/74038190/229223263-cf2e4b07-2615-4f87-9c38-e37600f8381a.gif" width="400">
+
+</div>
+
+<br>
 
 <!-- ═══════════════════ FOOTER ═══════════════════ -->
+
+<img src="https://user-images.githubusercontent.com/74038190/212284100-561aa473-3905-4a80-b561-0d28506553ee.gif" width="100%">
 
 <div align="center">
 
 <br>
-
-<img src="https://user-images.githubusercontent.com/74038190/229223263-cf2e4b07-2615-4f87-9c38-e37600f8381a.gif" width="300">
-
-<br><br>
 
 <img src="https://komarev.com/ghpvc/?username=sharath-kumar-2003&style=flat-square&color=30363d&label=visitors" alt="Profile Views" />
 
@@ -188,6 +211,8 @@ location   : India
 
 <sub>Thanks for stopping by — have a great day ✨</sub>
 
-<br>
+<br><br>
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:30363d,50:1a1b27,100:0d1117&height=120&section=footer" width="100%"/>
 
 </div>
