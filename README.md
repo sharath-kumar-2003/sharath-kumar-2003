@@ -1,90 +1,142 @@
-<h1 align="center">Your Name<span>.</span></h1>
+<div align="right">
+  <img src="https://komarev.com/ghpvc/?username=YOUR_USERNAME&style=flat-square&color=grey&label=profile+views" />
+</div>
 
-<p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Inter&weight=300&size=16&pause=1000&color=888888&center=true&vCenter=true&width=500&lines=Data+Engineer+in+the+Making;AI+%2F+ML+Explorer;Building+Real-World+Data+Systems" alt="Typing SVG" />
-</p>
-
-<p align="center">
-  <img src="https://media.giphy.com/media/qgQUggAC3Pfv687qPC/giphy.gif" width="380" alt="coding gif"/>
-</p>
-
----
-
-<table align="center">
-  <tr>
-    <td align="center" width="200"><sub>BACKGROUND</sub><br/><b>Your Degree / Self-taught</b></td>
-    <td align="center" width="200"><sub>FOCUS</sub><br/><b>Data Engineering + AI/ML</b></td>
-    <td align="center" width="200"><sub>LEARNING</sub><br/><b>Spark · Kafka · AWS · GCP</b></td>
-    <td align="center" width="200"><sub>TARGETING</sub><br/><b>Mastercard, FAANG &amp; Big Data cos</b></td>
-  </tr>
-</table>
-
----
-
-## Skills
-
-![Python](https://img.shields.io/badge/Python-90%25-111111?style=flat-square&labelColor=eeeeee)
-![SQL](https://img.shields.io/badge/SQL-85%25-111111?style=flat-square&labelColor=eeeeee)
-![Pandas / NumPy](https://img.shields.io/badge/Pandas%20%2F%20NumPy-88%25-111111?style=flat-square&labelColor=eeeeee)
-![Scikit-Learn](https://img.shields.io/badge/Scikit--Learn-75%25-111111?style=flat-square&labelColor=eeeeee)
-![Apache Spark](https://img.shields.io/badge/Apache%20Spark-70%25-111111?style=flat-square&labelColor=eeeeee)
-![Airflow](https://img.shields.io/badge/Airflow-72%25-111111?style=flat-square&labelColor=eeeeee)
-![Kafka](https://img.shields.io/badge/Kafka-65%25-111111?style=flat-square&labelColor=eeeeee)
-![AWS / GCP](https://img.shields.io/badge/AWS%20%2F%20GCP-60%25-111111?style=flat-square&labelColor=eeeeee)
-
----
-
-## Tech stack
-
-`Python` &nbsp;`SQL` &nbsp;`Apache Spark` &nbsp;`Kafka` &nbsp;`Airflow` &nbsp;`dbt` &nbsp;`AWS` &nbsp;`GCP` &nbsp;`PostgreSQL` &nbsp;`Pandas` &nbsp;`Scikit-Learn` &nbsp;`Docker`
-
----
-
-## Projects
+<br/>
 
 <table>
-  <tr>
-    <td width="50%" valign="top">
-      <h4>01 — Real-time Streaming Pipeline</h4>
-      <p>End-to-end pipeline ingesting live events via Kafka, processing with Spark Structured Streaming, landing in a cloud data warehouse with monitoring.</p>
-      <p><code>Kafka</code> <code>Spark</code> <code>Airflow</code> <code>AWS S3</code></p>
-      <a href="#">→ View on GitHub</a>
-    </td>
-    <td width="50%" valign="top">
-      <h4>02 — ML Model Serving Pipeline</h4>
-      <p>Trained a classifier on real-world data, built a full feature engineering pipeline, deployed with automated retraining and drift detection.</p>
-      <p><code>Python</code> <code>Scikit-Learn</code> <code>Docker</code> <code>FastAPI</code></p>
-      <a href="#">→ View on GitHub</a>
-    </td>
-  </tr>
-  <tr>
-    <td width="50%" valign="top">
-      <h4>03 — ETL with Orchestration</h4>
-      <p>Scheduled ETL with Airflow DAGs pulling from REST APIs, transforming with Python + dbt, loading into PostgreSQL with data quality checks.</p>
-      <p><code>Airflow</code> <code>dbt</code> <code>PostgreSQL</code> <code>Python</code></p>
-      <a href="#">→ View on GitHub</a>
-    </td>
-    <td width="50%" valign="top">
-      <h4>04 — Data Analysis Dashboard</h4>
-      <p>Interactive EDA on a large public dataset — cleaned, transformed, and visualised with Pandas + Matplotlib + a Streamlit frontend.</p>
-      <p><code>Pandas</code> <code>Matplotlib</code> <code>Streamlit</code> <code>SQL</code></p>
-      <a href="#">→ View on GitHub</a>
-    </td>
-  </tr>
+<tr>
+<td width="60%" valign="middle">
+
+<sub>AVAILABLE FOR OPPORTUNITIES</sub>
+
+# Your Name.
+
+<sub>DATA ENGINEER &nbsp;·&nbsp; AI / ML &nbsp;·&nbsp; BUILDER</sub>
+
+<br/>
+
+I turn messy, raw data into clean pipelines and meaningful systems. Obsessed with distributed computing, streaming data, and making things scale.
+
+</td>
+<td width="40%" align="center" valign="middle">
+  <img src="https://media.giphy.com/media/unQ3IJU2RG7DO/giphy.gif" width="240" style="border-radius:16px" alt="anime coding" />
+</td>
+</tr>
 </table>
 
 ---
 
-## GitHub stats
+<table>
+<tr>
+<td width="45%" valign="top">
+
+### About
+
+| | |
+|---|---|
+| **Background** | Your Degree / Self-taught |
+| **Focus** | Data Engineering + AI/ML |
+| **Learning** | Spark · Kafka · AWS · GCP |
+| **Based in** | Mumbai, India |
+| **Targeting** | Mastercard · FAANG |
+
+<br/>
+
+### Tech Stack
+
+`Python` `SQL` `Apache Spark` `Kafka` `Airflow` `dbt`
+`AWS` `GCP` `PostgreSQL` `Pandas` `NumPy` `Scikit-Learn` `Docker` `FastAPI`
+
+</td>
+<td width="10%"></td>
+<td width="45%" valign="top">
+
+### Skills
+
+```
+Python         ████████████████████░░  90%
+SQL            ███████████████████░░░  85%
+Pandas/NumPy   ████████████████████░░  88%
+Spark          ████████████████░░░░░░  70%
+Kafka          ███████████████░░░░░░░  65%
+Airflow        ████████████████░░░░░░  72%
+Scikit-Learn   █████████████████░░░░░  75%
+AWS / GCP      ██████████████░░░░░░░░  60%
+```
+
+</td>
+</tr>
+</table>
+
+---
+
+### Projects
+
+<table>
+<tr>
+<td width="50%" valign="top">
+
+**01 — Real-time Streaming Pipeline**
+Live event ingestion via Kafka, Spark Structured Streaming for transforms, landing in a cloud data warehouse with automated alerting.
+
+`Kafka` `Spark` `Airflow` `AWS S3` &nbsp;·&nbsp; [**view →**](#)
+
+</td>
+<td width="50%" valign="top">
+
+**02 — ML Model Serving Pipeline**
+End-to-end classifier — feature engineering, training, Docker deployment, automated retraining + drift detection baked in.
+
+`Python` `Scikit-Learn` `Docker` `FastAPI` &nbsp;·&nbsp; [**view →**](#)
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+**03 — Orchestrated ETL System**
+Scheduled Airflow DAGs pulling from REST APIs, transforming with dbt, loading into PostgreSQL with quality checks.
+
+`Airflow` `dbt` `PostgreSQL` `Python` &nbsp;·&nbsp; [**view →**](#)
+
+</td>
+<td width="50%" valign="top">
+
+**04 — Data Analysis Dashboard**
+Deep-dive EDA on a large public dataset with a Streamlit frontend for interactive exploration and insight sharing.
+
+`Pandas` `Matplotlib` `Streamlit` `SQL` &nbsp;·&nbsp; [**view →**](#)
+
+</td>
+</tr>
+</table>
+
+---
+
+### Currently in my head
+
+<table>
+<tr>
+<td align="center" width="50%">
+  <img src="https://media.giphy.com/media/3o7abB06u9bNzA8lu8/giphy.gif" width="100%" style="border-radius:12px;max-width:360px" /><br/>
+  <sub>debugging at 2am</sub>
+</td>
+<td align="center" width="50%">
+  <img src="https://media.giphy.com/media/WUlplcMpOCEmTGBtBW/giphy.gif" width="100%" style="border-radius:12px;max-width:360px" /><br/>
+  <sub>when the pipeline finally works</sub>
+</td>
+</tr>
+</table>
+
+---
+
+### GitHub Stats
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=YOUR_USERNAME&show_icons=true&hide_border=true&theme=default&title_color=111111&text_color=555555&icon_color=111111&bg_color=ffffff00" height="155"/>
+  <img src="https://github-readme-stats.vercel.app/api?username=YOUR_USERNAME&show_icons=true&hide_border=true&theme=default&title_color=111111&text_color=666666&icon_color=111111&bg_color=ffffff00" height="150" />
   &nbsp;
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=YOUR_USERNAME&hide_border=true&background=ffffff00&stroke=cccccc&ring=111111&fire=111111&currStreakLabel=111111&sideLabels=555555&currStreakNum=111111&sideNums=555555&dates=aaaaaa" height="155"/>
-</p>
-
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=YOUR_USERNAME&layout=compact&hide_border=true&theme=default&title_color=111111&text_color=555555&bg_color=ffffff00" />
+  <img src="https://github-readme-streak-stats.herokuapp.com/?user=YOUR_USERNAME&hide_border=true&background=ffffff00&stroke=e0e0e0&ring=111111&fire=111111&currStreakLabel=111111&sideLabels=999999&currStreakNum=111111&sideNums=999999&dates=bbbbbb" height="150" />
 </p>
 
 <p align="center">
@@ -93,24 +145,32 @@
 
 ---
 
-<p align="center">
-  <img src="https://media.giphy.com/media/L1R1tvI9svkIWwpVYr/giphy.gif" width="360" alt="data gif"/>
-</p>
-
----
-
-## Connect
+### Connect
 
 <table align="center">
-  <tr>
-    <td align="center" width="180"><sub>LINKEDIN</sub><br/><b>your-handle</b></td>
-    <td align="center" width="180"><sub>EMAIL</sub><br/><b>you@email.com</b></td>
-    <td align="center" width="180"><sub>TWITTER / X</sub><br/><b>@yourhandle</b></td>
-    <td align="center" width="180"><sub>RESUME</sub><br/><b>View PDF →</b></td>
-  </tr>
+<tr>
+<td align="center" width="150">
+  <sub>LINKEDIN</sub><br/>
+  <b><a href="#">your-handle</a></b>
+</td>
+<td align="center" width="150">
+  <sub>EMAIL</sub><br/>
+  <b><a href="#">you@mail.com</a></b>
+</td>
+<td align="center" width="150">
+  <sub>TWITTER / X</sub><br/>
+  <b><a href="#">@handle</a></b>
+</td>
+<td align="center" width="150">
+  <sub>RESUME</sub><br/>
+  <b><a href="#">view pdf →</a></b>
+</td>
+</tr>
 </table>
 
 <br/>
 
-<p align="center"><i>"Data is the new oil — I'm building the refineries."</i></p>
-<p align="center"><sub>Open to internships &amp; full-time roles · Mumbai, IN</sub></p>
+<p align="center">
+  <i>"Data is the new oil — I'm building the refineries."</i><br/>
+  <sub>Open to internships &amp; full-time · Mumbai, IN</sub>
+</p>
