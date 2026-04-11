@@ -1,183 +1,254 @@
-<div align="right">
-  <img src="https://komarev.com/ghpvc/?username=sharath-kumar-2003&style=flat-square&color=grey&label=profile+views" />
+<div align="center">
+
+<!-- ━━━━━━━━━━━━━━━━ HEADER BANNER ━━━━━━━━━━━━━━━━ -->
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,50:161b22,100:6e40c9&height=220&section=header&text=&fontSize=0" width="100%"/>
+
+<!-- ━━━━━━━━━━━━━━━━ HERO ━━━━━━━━━━━━━━━━ -->
+
+<br>
+
+<img src="https://user-images.githubusercontent.com/74038190/213910845-af37a709-8995-40d6-be59-724571e17571.gif" width="900">
+
+<br><br>
+
+# `M Sharath Kumar`
+
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=22&duration=3000&pause=1000&color=A78BFA&center=true&vCenter=true&multiline=true&repeat=true&width=600&height=80&lines=Data+Engineer+%E2%94%82+ML+Architect;Building+Intelligence+from+Raw+Data" alt="Typing SVG" />
+
+<br>
+
+<a href="mailto:Sharathkumar2003.mca@email.com">
+  <img src="https://img.shields.io/badge/Email-0d1117?style=for-the-badge&logo=gmail&logoColor=a78bfa" alt="Email"/>
+</a>
+&nbsp;
+<a href="#">
+  <img src="https://img.shields.io/badge/LinkedIn-0d1117?style=for-the-badge&logo=linkedin&logoColor=a78bfa" alt="LinkedIn"/>
+</a>
+&nbsp;
+<a href="#">
+  <img src="https://img.shields.io/badge/Portfolio-0d1117?style=for-the-badge&logo=safari&logoColor=a78bfa" alt="Portfolio"/>
+</a>
+
+<br>
+
+<img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif" width="100%">
+
 </div>
 
-<table>
-<tr>
-<td width="58%" valign="middle">
+<!-- ━━━━━━━━━━━━━━━━ ABOUT ━━━━━━━━━━━━━━━━ -->
 
-<br/>
+<br>
 
-> *available for opportunities*
+<div align="center">
+  <h2>
+    <img src="https://media2.giphy.com/media/QssGEmpkyEOhBCb7e1/giphy.gif?cid=ecf05e47a0n3gi1bfqntqmob8g9aid1oyj2wr3ds3mg700bl&rid=giphy.gif" width="24">
+    &nbsp; About Me
+  </h2>
+</div>
 
-# Sharath Kumar.
-### `Data Engineer` · `AI/ML` · `Builder`
-
-<br/>
-
-I turn raw, messy data into clean pipelines and scalable systems.  
-Obsessed with distributed computing, streaming data & making things work at scale.
-
-<br/>
-
-</td>
-<td width="42%" align="center" valign="top">
-<img src="https://media2.giphy.com/media/S9RnJWRWoiRZlHgaHa/giphy.gif" width="100%" style="border-radius:12px" alt="anime coder gif" />
-</td>
-</tr>
-</table>
-
----
-
-<table align="center">
-<tr>
-<td align="center" width="220"><sub>BACKGROUND</sub><br/><b>Self-taught / Degree</b></td>
-<td align="center" width="220"><sub>FOCUS</sub><br/><b>Data Engineering + AI/ML</b></td>
-<td align="center" width="220"><sub>BASED IN</sub><br/><b>Mumbai, India</b></td>
-<td align="center" width="220"><sub>TARGETING</sub><br/><b>Mastercard · FAANG</b></td>
-</tr>
-</table>
-
----
-
-## ⚔️ Skills & Arsenal
+<br>
 
 ```
-Python         ████████████████████░░  90%
-SQL            ███████████████████░░░  85%
-Pandas/NumPy   ████████████████████░░  88%
-Spark          ████████████████░░░░░░  70%
-Kafka          ███████████████░░░░░░░  65%
-Airflow        ████████████████░░░░░░  72%
-Scikit-Learn   █████████████████░░░░░  75%
-AWS / GCP      ██████████████░░░░░░░░  60%
+╔══════════════════════════════════════════════════════════════════╗
+║                                                                  ║
+║   > Aspiring Data Engineer turning complex raw information       ║
+║     into scalable, production-grade intelligence systems.        ║
+║                                                                  ║
+║   > Currently pursuing MCA — specializing in Data Engineering    ║
+║     and Applied Artificial Intelligence.                         ║
+║                                                                  ║
+║   > I build the backbone: robust pipelines, scalable             ║
+║     architectures, and efficient ML models.                      ║
+║                                                                  ║
+╚══════════════════════════════════════════════════════════════════╝
 ```
 
-**Tech Stack:**
-`Python` `SQL` `Apache Spark` `Kafka` `Airflow` `dbt` `AWS` `GCP` `PostgreSQL` `Pandas` `NumPy` `Scikit-Learn` `Docker` `FastAPI` `Git`
+<br>
 
----
-
-## ⚡ The Swordsman's Code
-
+<div align="center">
 <table>
 <tr>
-<td width="65%" valign="middle">
+<td width="50%" align="center">
 
-> *"A swordsman who can't cut through bugs... isn't a data engineer."*
-> — **Zoro, probably**
+**`Currently Learning`**
 
-When I'm not building pipelines, I'm sharpening my blade on Spark optimisations, Kafka internals, and cloud architecture. Every PR is a duel. Every deployment is a victory.
+Deep Learning · MLOps · Cloud Architecture
 
 </td>
-<td width="35%" align="center">
-<img src="https://media3.giphy.com/media/9DNhJeQf1vR1zsYKlI/200.gif" width="200" style="border-radius:12px" alt="anime swordsman" />
+<td width="50%" align="center">
+
+**`Degree`**
+
+MCA — Masters in Computer Applications
+
 </td>
 </tr>
 </table>
+</div>
 
----
+<br>
 
-## 🚀 Projects
+<img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif" width="100%">
 
+<!-- ━━━━━━━━━━━━━━━━ TECH STACK ━━━━━━━━━━━━━━━━ -->
+
+<br>
+
+<div align="center">
+  <h2>
+    ⚙️ &nbsp; Tech Arsenal
+  </h2>
+</div>
+
+<br>
+
+<div align="center">
+
+| **Category** | **Technologies** |
+|:---:|:---:|
+| **Languages** | ![Python](https://img.shields.io/badge/Python-0d1117?style=for-the-badge&logo=python&logoColor=a78bfa) ![SQL](https://img.shields.io/badge/SQL-0d1117?style=for-the-badge&logo=postgresql&logoColor=a78bfa) ![JavaScript](https://img.shields.io/badge/JavaScript-0d1117?style=for-the-badge&logo=javascript&logoColor=a78bfa) |
+| **Data & ML** | ![TensorFlow](https://img.shields.io/badge/TensorFlow-0d1117?style=for-the-badge&logo=tensorflow&logoColor=a78bfa) ![PyTorch](https://img.shields.io/badge/PyTorch-0d1117?style=for-the-badge&logo=pytorch&logoColor=a78bfa) ![Pandas](https://img.shields.io/badge/Pandas-0d1117?style=for-the-badge&logo=pandas&logoColor=a78bfa) |
+| **Infrastructure** | ![Docker](https://img.shields.io/badge/Docker-0d1117?style=for-the-badge&logo=docker&logoColor=a78bfa) ![Apache Spark](https://img.shields.io/badge/Spark-0d1117?style=for-the-badge&logo=apachespark&logoColor=a78bfa) ![Kafka](https://img.shields.io/badge/Kafka-0d1117?style=for-the-badge&logo=apachekafka&logoColor=a78bfa) |
+| **Cloud & Tools** | ![AWS](https://img.shields.io/badge/AWS-0d1117?style=for-the-badge&logo=amazonaws&logoColor=a78bfa) ![Git](https://img.shields.io/badge/Git-0d1117?style=for-the-badge&logo=git&logoColor=a78bfa) ![Linux](https://img.shields.io/badge/Linux-0d1117?style=for-the-badge&logo=linux&logoColor=a78bfa) |
+
+</div>
+
+<br>
+
+<img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif" width="100%">
+
+<!-- ━━━━━━━━━━━━━━━━ PROJECTS ━━━━━━━━━━━━━━━━ -->
+
+<br>
+
+<div align="center">
+  <h2>
+    🏗️ &nbsp; Selected Works
+  </h2>
+</div>
+
+<br>
+
+<div align="center">
+
+<a href="#">
+<img width="400" src="https://github-readme-stats.vercel.app/api/pin/?username=YOUR_GITHUB_USERNAME&repo=ingestion-engine&theme=midnight-purple&bg_color=0d1117&border_color=1a1b27&icon_color=a78bfa&title_color=a78bfa&text_color=8b949e" />
+</a>
+&nbsp;&nbsp;
+<a href="#">
+<img width="400" src="https://github-readme-stats.vercel.app/api/pin/?username=YOUR_GITHUB_USERNAME&repo=latency-model&theme=midnight-purple&bg_color=0d1117&border_color=1a1b27&icon_color=a78bfa&title_color=a78bfa&text_color=8b949e" />
+</a>
+
+</div>
+
+<br>
+
+<div align="center">
 <table>
 <tr>
 <td width="50%" valign="top">
 
-**`01` Real-time Streaming Pipeline**
+### ` 01 ` Ingestion Engine
+> Real-time data processing pipeline for high-throughput event streaming with fault-tolerant architecture.
 
-Live event ingestion via Kafka, Spark Structured Streaming for transforms, landing in a cloud data warehouse with automated alerting.
-
-`Kafka` `Spark` `Airflow` `AWS S3` · [**view →**](https://github.com/sharath-kumar-2003)
+`Python` `Kafka` `Spark`
 
 </td>
 <td width="50%" valign="top">
 
-**`02` ML Model Serving Pipeline**
+### ` 02 ` Latency Model
+> Predictive analytics system for network latency optimization using ensemble methods and time-series forecasting.
 
-End-to-end classifier — feature engineering, Docker deployment, automated retraining + drift detection baked in.
-
-`Python` `Scikit-Learn` `Docker` `FastAPI` · [**view →**](https://github.com/sharath-kumar-2003)
+`TensorFlow` `Pandas` `LSTM`
 
 </td>
 </tr>
 <tr>
 <td width="50%" valign="top">
 
-**`03` Orchestrated ETL System**
+### ` 03 ` API Core
+> RESTful backend with rate limiting, JWT auth, and auto-scaling microservices orchestration.
 
-Airflow DAGs pulling from REST APIs, dbt for transforms, PostgreSQL as destination with data quality checks.
-
-`Airflow` `dbt` `PostgreSQL` `Python` · [**view →**](https://github.com/sharath-kumar-2003)
+`Node.js` `Docker` `Redis`
 
 </td>
 <td width="50%" valign="top">
 
-**`04` Data Analysis Dashboard**
+### ` 04 ` Neural Flow
+> AI pipeline optimization framework automating model training, evaluation, and deployment workflows.
 
-Deep-dive EDA on a large public dataset with a Streamlit frontend for interactive exploration.
-
-`Pandas` `Matplotlib` `Streamlit` `SQL` · [**view →**](https://github.com/sharath-kumar-2003)
+`PyTorch` `MLflow` `Airflow`
 
 </td>
 </tr>
 </table>
+</div>
 
----
+<br>
 
-## 🎌 Current Mood
+<img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif" width="100%">
 
-<table>
-<tr>
-<td align="center" width="33%">
-<img src="https://media2.giphy.com/media/VKOMfqqmGfw7CfrCUg/giphy.gif" width="100%" style="border-radius:10px" /><br/>
-<sub>training arc — always</sub>
-</td>
-<td align="center" width="33%">
-<img src="https://media2.giphy.com/media/66M6ZwJkTLYikvhrqZ/giphy.gif" width="100%" style="border-radius:10px" /><br/>
-<sub>debugging at 2am</sub>
-</td>
-<td align="center" width="33%">
-<img src="https://media2.giphy.com/media/9Pc9JcsTV0mEkyGIqu/giphy.gif" width="100%" style="border-radius:10px" /><br/>
-<sub>when the pipeline finally works</sub>
-</td>
-</tr>
-</table>
+<!-- ━━━━━━━━━━━━━━━━ GITHUB STATS ━━━━━━━━━━━━━━━━ -->
 
----
+<br>
 
-## 📊 GitHub Stats
+<div align="center">
+  <h2>
+    📊 &nbsp; GitHub Analytics
+  </h2>
+</div>
 
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=sharath-kumar-2003&show_icons=true&hide_border=true&theme=default&title_color=111111&text_color=666666&icon_color=111111&bg_color=ffffff00&rank_icon=github" height="160" />
-  &nbsp;&nbsp;
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=sharath-kumar-2003&hide_border=true&background=ffffff00&stroke=e0e0e0&ring=111111&fire=111111&currStreakLabel=111111&sideLabels=999999&currStreakNum=111111&sideNums=999999&dates=bbbbbb" height="160" />
-</p>
+<br>
 
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=sharath-kumar-2003&layout=compact&hide_border=true&theme=default&title_color=111111&text_color=666666&bg_color=ffffff00" />
-</p>
+<div align="center">
 
-<p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=sharath-kumar-2003&theme=minimal&hide_border=true&bg_color=ffffff00" />
-</p>
+<img width="49%" src="https://github-readme-stats.vercel.app/api?username=YOUR_GITHUB_USERNAME&show_icons=true&theme=midnight-purple&bg_color=0d1117&border_color=1a1b27&icon_color=a78bfa&title_color=a78bfa&text_color=8b949e&hide_border=false&count_private=true" />
+&nbsp;
+<img width="49%" src="https://github-readme-streak-stats.herokuapp.com/?user=YOUR_GITHUB_USERNAME&theme=midnight-purple&background=0d1117&border=1a1b27&stroke=a78bfa&ring=a78bfa&fire=c084fc&currStreakNum=e0def4&sideNums=e0def4&currStreakLabel=a78bfa&sideLabels=8b949e&dates=6e7681" />
 
----
+</div>
 
-## 📡 Connect
+<br>
 
-<table align="center">
-<tr>
-<td align="center" width="180"><sub>LINKEDIN</sub><br/><b><a href="#">your-handle</a></b></td>
-<td align="center" width="180"><sub>EMAIL</sub><br/><b><a href="#">you@mail.com</a></b></td>
-<td align="center" width="180"><sub>TWITTER / X</sub><br/><b><a href="#">@yourhandle</a></b></td>
-<td align="center" width="180"><sub>RESUME</sub><br/><b><a href="#">view pdf →</a></b></td>
-</tr>
-</table>
+<div align="center">
+  <img width="60%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=YOUR_GITHUB_USERNAME&layout=compact&theme=midnight-purple&bg_color=0d1117&border_color=1a1b27&title_color=a78bfa&text_color=8b949e&hide_border=false&langs_count=8" />
+</div>
 
-<br/>
+<br>
 
-<p align="center">
-<i>"A swordsman cuts through code, not excuses."</i><br/>
-<sub>Open to internships & full-time · Mumbai, IN</sub>
-</p>
+<div align="center">
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=YOUR_GITHUB_USERNAME&bg_color=0d1117&color=a78bfa&line=6e40c9&point=c084fc&area_color=6e40c9&area=true&hide_border=true" width="95%"/>
+</div>
+
+<br>
+
+<img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif" width="100%">
+
+<!-- ━━━━━━━━━━━━━━━━ AESTHETIC GIF ━━━━━━━━━━━━━━━━ -->
+
+<br>
+
+<div align="center">
+  <img src="https://user-images.githubusercontent.com/74038190/212284115-f47cd8ff-2ffb-4b04-b5bf-4d1c14c0247f.gif" width="900">
+</div>
+
+<br>
+
+<!-- ━━━━━━━━━━━━━━━━ SNAKE & FOOTER ━━━━━━━━━━━━━━━━ -->
+
+<div align="center">
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:6e40c9,50:161b22,100:0d1117&height=120&section=footer" width="100%"/>
+
+<br>
+
+<img src="https://komarev.com/ghpvc/?username=YOUR_GITHUB_USERNAME&style=for-the-badge&color=6e40c9&label=PROFILE+VIEWS" alt="Profile Views" />
+
+<br><br>
+
+```
+⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀ "Engineering Intelligence_"  ⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀
+```
+
+</div>
