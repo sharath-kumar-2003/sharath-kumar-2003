@@ -89,22 +89,19 @@
 
 ### ▌ GITHUB DIAGNOSTICS ▌
 
-*(⚠️ Replace `anuraghazra` in the raw markdown with your actual GitHub username to link your stats!)*
-
 <br>
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=anuraghazra&show_icons=true&theme=midnight-purple&bg_color=0d1117&border_color=A78BFA&icon_color=a78bfa&title_color=a78bfa&text_color=8b949e&hide_border=false" width="48%" />
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=anuraghazra&theme=midnight-purple&background=0d1117&border=A78BFA&stroke=a78bfa&ring=a78bfa&fire=c084fc&currStreakNum=e0def4&sideNums=e0def4&currStreakLabel=a78bfa&sideLabels=8b949e&dates=6e7681" width="48%" />
+  <img src="https://github-readme-stats.vercel.app/api?username=YOUR_GITHUB_USERNAME&show_icons=true&theme=midnight-purple&bg_color=0d1117&border_color=1a1b27&icon_color=a78bfa&title_color=a78bfa&text_color=8b949e&hide_border=false&count_private=true" width="48%" />
+  <img src="https://github-readme-streak-stats.herokuapp.com/?user=YOUR_GITHUB_USERNAME&theme=midnight-purple&background=0d1117&border=1a1b27&stroke=a78bfa&ring=a78bfa&fire=c084fc&currStreakNum=e0def4&sideNums=e0def4&currStreakLabel=a78bfa&sideLabels=8b949e&dates=6e7681" width="48%" />
 </p>
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=anuraghazra&layout=compact&theme=midnight-purple&bg_color=0d1117&border_color=A78BFA&title_color=a78bfa&text_color=8b949e&hide_border=false" width="48%" />
-  <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=anuraghazra&theme=tol&bg_color=0d1117&title_color=a78bfa&text_color=8b949e" width="48%" />
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=YOUR_GITHUB_USERNAME&layout=compact&theme=midnight-purple&bg_color=0d1117&border_color=1a1b27&title_color=a78bfa&text_color=8b949e&hide_border=false" width="48%" />
 </p>
 
 <p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=anuraghazra&bg_color=0d1117&color=a78bfa&line=6e40c9&point=c084fc&area_color=6e40c9&area=true&hide_border=false&custom_title=System%20Contributions&title_color=A78BFA" width="97%" />
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=YOUR_GITHUB_USERNAME&bg_color=0d1117&color=a78bfa&line=6e40c9&point=c084fc&area_color=6e40c9&area=true&hide_border=true" width="97%" />
 </p>
 
 <br>
@@ -123,16 +120,67 @@
 
 <p align="center">
   <a href="#">
-    <img src="https://github-readme-stats.vercel.app/api/pin/?username=anuraghazra&repo=github-readme-stats&theme=midnight-purple&bg_color=0d1117&border_color=A78BFA&icon_color=a78bfa&title_color=a78bfa&text_color=8b949e" width="48%"/>
+    <img src="https://github-readme-stats.vercel.app/api/pin/?username=YOUR_GITHUB_USERNAME&repo=ingestion-engine&theme=midnight-purple&bg_color=0d1117&border_color=1a1b27&icon_color=a78bfa&title_color=a78bfa&text_color=8b949e" width="48%"/>
   </a>
   <a href="#">
-    <img src="https://github-readme-stats.vercel.app/api/pin/?username=anuraghazra&repo=vscode-andromeda&theme=midnight-purple&bg_color=0d1117&border_color=A78BFA&icon_color=a78bfa&title_color=a78bfa&text_color=8b949e" width="48%"/>
+    <img src="https://github-readme-stats.vercel.app/api/pin/?username=YOUR_GITHUB_USERNAME&repo=latency-model&theme=midnight-purple&bg_color=0d1117&border_color=1a1b27&icon_color=a78bfa&title_color=a78bfa&text_color=8b949e" width="48%"/>
   </a>
 </p>
 
 <br>
 
+<div align="center">
+<table>
+<tr>
+<td width="50%" valign="top">
+
+### ` 01 ` Ingestion Engine
+> Real-time data processing pipeline for high-throughput event streaming with fault-tolerant architecture.
+
+`Python` `Kafka` `Spark`
+
+</td>
+<td width="50%" valign="top">
+
+### ` 02 ` Latency Model
+> Predictive analytics system for network latency optimization using ensemble methods and time-series forecasting.
+
+`TensorFlow` `Pandas` `LSTM`
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+### ` 03 ` API Core
+> RESTful backend with rate limiting, JWT auth, and auto-scaling microservices orchestration.
+
+`Node.js` `Docker` `Redis`
+
+</td>
+<td width="50%" valign="top">
+
+### ` 04 ` Neural Flow
+> AI pipeline optimization framework automating model training, evaluation, and deployment workflows.
+
+`PyTorch` `MLflow` `Airflow`
+
+</td>
+</tr>
+</table>
+</div>
+
+<br>
+
 <img src="https://raw.githubusercontent.com/andreasbm/readme/master/assets/lines/purple.gif" width="100%">
+
+<!-- ━━━━━━━━━━━━━━━━ AESTHETIC GIF ━━━━━━━━━━━━━━━━ -->
+
+<br>
+
+<div align="center">
+  <img src="https://user-images.githubusercontent.com/74038190/212284115-f47cd8ff-2ffb-4b04-b5bf-4d1c14c0247f.gif" width="900" style="border-radius: 10px;">
+</div>
 
 <br>
 
@@ -149,34 +197,6 @@
 <br><br>
 
 ```text
-⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀ "Engineering Intelligence_"  ⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀
-```
-
-</div>c.gif" width="100%">
-
-<!-- ━━━━━━━━━━━━━━━━ AESTHETIC GIF ━━━━━━━━━━━━━━━━ -->
-
-<br>
-
-<div align="center">
-  <img src="https://user-images.githubusercontent.com/74038190/212284115-f47cd8ff-2ffb-4b04-b5bf-4d1c14c0247f.gif" width="900">
-</div>
-
-<br>
-
-<!-- ━━━━━━━━━━━━━━━━ SNAKE & FOOTER ━━━━━━━━━━━━━━━━ -->
-
-<div align="center">
-
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:6e40c9,50:161b22,100:0d1117&height=120&section=footer" width="100%"/>
-
-<br>
-
-<img src="https://komarev.com/ghpvc/?username=YOUR_GITHUB_USERNAME&style=for-the-badge&color=6e40c9&label=PROFILE+VIEWS" alt="Profile Views" />
-
-<br><br>
-
-```
 ⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀ "Engineering Intelligence_"  ⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀
 ```
 
