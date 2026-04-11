@@ -1,5 +1,5 @@
 <div align="right">
-  <img src="https://komarev.com/ghpvc/?username=YOUR_USERNAME&style=flat-square&color=grey&label=profile+views" />
+  <img src="https://komarev.com/ghpvc/?username=sharath-kumar-2003&style=flat-square&color=grey&label=profile+views" />
 </div>
 
 <br/>
@@ -134,13 +134,13 @@ Deep-dive EDA on a large public dataset with a Streamlit frontend for interactiv
 ### GitHub Stats
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=YOUR_USERNAME&show_icons=true&hide_border=true&theme=default&title_color=111111&text_color=666666&icon_color=111111&bg_color=ffffff00" height="150" />
+  <img src="https://github-readme-stats.vercel.app/api?username=sharath-kumar-2003&show_icons=true&hide_border=true&theme=default&title_color=111111&text_color=666666&icon_color=111111&bg_color=ffffff00" height="150" />
   &nbsp;
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=YOUR_USERNAME&hide_border=true&background=ffffff00&stroke=e0e0e0&ring=111111&fire=111111&currStreakLabel=111111&sideLabels=999999&currStreakNum=111111&sideNums=999999&dates=bbbbbb" height="150" />
+  <img src="https://github-readme-streak-stats.herokuapp.com/?user=sharath-kumar-2003&hide_border=true&background=ffffff00&stroke=e0e0e0&ring=111111&fire=111111&currStreakLabel=111111&sideLabels=999999&currStreakNum=111111&sideNums=999999&dates=bbbbbb" height="150" />
 </p>
 
 <p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=YOUR_USERNAME&theme=minimal&hide_border=true&bg_color=ffffff00" />
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=sharath-kumar-2003&theme=minimal&hide_border=true&bg_color=ffffff00" />
 </p>
 
 ---
@@ -171,6 +171,6 @@ Deep-dive EDA on a large public dataset with a Streamlit frontend for interactiv
 <br/>
 
 <p align="center">
-  <i>"Data is the new oil — I'm building the refineries."</i><br/>
-  <sub>Open to internships &amp; full-time · Mumbai, IN</sub>
+  <i>"Data is the new oil | I'm building the refineries."</i><br/>
+  <sub>Open to internships &amp; full-time · Huballi, IN</sub>
 </p>
