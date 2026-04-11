@@ -6,13 +6,13 @@
 
 <!-- ━━━━━━━━━━━━━━━━ HERO ━━━━━━━━━━━━━━━━ -->
 
-<img src="https://media.tenor.com/bZeXtvzTWeAAAAAd/cyberpunk-raining.gif" width="900" style="border-radius: 10px; box-shadow: 0px 4px 15px rgba(167, 139, 250, 0.2);">
+<img src="https://user-images.githubusercontent.com/74038190/213910845-af37a709-8995-40d6-be59-724571e17571.gif" width="900" style="border-radius: 10px;">
 
 <br><br>
 
 # ✧ M Sharath Kumar ✧
 
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=24&duration=3000&pause=1000&color=A78BFA&center=true&vCenter=true&multiline=true&repeat=true&width=700&height=80&lines=Data+Engineer+%E2%94%82+ML+Architect;Building+Intelligence+from+Raw+Data;Crafting+Production-Grade+AI+%E2%9A%9B%EF%B8%8F" alt="Typing SVG" />
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=24&duration=3000&pause=1000&color=A78BFA&center=true&vCenter=true&multiline=true&repeat=true&width=700&height=80&lines=Data+Engineer+%E2%94%82+ML+Architect;Building+Intelligence+from+Raw+Data" alt="Typing SVG" />
 
 <p align="center">
   <a href="mailto:Sharathkumar2003.mca@email.com">
@@ -41,16 +41,18 @@
 ### ▌ ABOUT ME ▌
 
 ```text
-> 01000010 01001111 01010010 01001110 00100000 01010100 01001111 00100000 01000011 01001111 01000100 01000101
-
-╔════════════════════════════════════════════════════════════════════════════════════════╗
-║  [*] STATUS  : ONLINE                                                                  ║
-║  [*] MISSION : Transforming raw data noise into scalable, intelligent signals.         ║
-║  [*] CLASS   : Aspiring Data Engineer & Applied AI Architect.                          ║
-║  [*] BASE    : Deep Learning, MLOps, Distributed Systems & Cloud Architecture.         ║
-║  [*] LORE    : Currently leveling up via an MCA degree. Specializing in high-throughput║
-║                pipelines and bullet-proof ML models.                                   ║
-╚════════════════════════════════════════════════════════════════════════════════════════╝
+╔══════════════════════════════════════════════════════════════════╗
+║                                                                  ║
+║   > Aspiring Data Engineer turning complex raw information       ║
+║     into scalable, production-grade intelligence systems.        ║
+║                                                                  ║
+║   > Currently pursuing MCA — specializing in Data Engineering    ║
+║     and Applied Artificial Intelligence.                         ║
+║                                                                  ║
+║   > I build the backbone: robust pipelines, scalable             ║
+║     architectures, and efficient ML models.                      ║
+║                                                                  ║
+╚══════════════════════════════════════════════════════════════════╝
 ```
 
 <br>
@@ -126,15 +128,6 @@
   <a href="#">
     <img src="https://github-readme-stats.vercel.app/api/pin/?username=anuraghazra&repo=vscode-andromeda&theme=midnight-purple&bg_color=0d1117&border_color=A78BFA&icon_color=a78bfa&title_color=a78bfa&text_color=8b949e" width="48%"/>
   </a>
-</p>
-
-<!-- ━━━━━━━━━━━━━━━━ EXTRA AESTHETIC GIFS ━━━━━━━━━━━━━━━━ -->
-
-<br>
-
-<p align="center">
-  <img src="https://i.pinimg.com/originals/fa/7d/5a/fa7d5a5700fc6017088b901fc46d2994.gif" width="48%" style="border-radius:10px; border: 1px solid #1a1b27;">
-  <img src="https://i.pinimg.com/originals/44/22/a8/4422a86c66cf17fbbcc3ae1342bedfe2.gif" width="48%" style="border-radius:10px; border: 1px solid #1a1b27;">
 </p>
 
 <br>
