@@ -199,7 +199,7 @@ location   : India
 
 <br><br>
 
-<sub>Thanks for stopping by — have a great day ✨</sub>
+<sub style="font-size:50 px">Thanks for stopping by — have a great day ✨</sub>
 
 <br><br>
 
